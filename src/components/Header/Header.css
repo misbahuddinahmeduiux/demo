@@ -1,0 +1,16 @@
+.header{
+    background:#2563eb;
+    color:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.header h1{
+    margin:0;
+}
+
+.header p{
+    margin-top:10px;
+    color:#dbeafe;
+}

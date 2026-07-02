@@ -1,0 +1,33 @@
+.task-row{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:white;
+    padding:15px;
+    margin-bottom:10px;
+
+    border-radius:8px;
+
+}
+
+.task-row.completed{
+
+    background:#8ef58e;
+
+}
+
+.task-row button{
+
+    margin-left:8px;
+    padding:8px 15px;
+
+}
+
+.task-row button:disabled{
+
+    opacity:.5;
+    cursor:not-allowed;
+
+}
